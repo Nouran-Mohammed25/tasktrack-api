@@ -15,7 +15,7 @@ reproducible environment that runs identically on any machine.
 docker build --load -t tasktrack-api .
 Status: Docker containerization complete and tested.
 
-## Deployment on VPS
+##  Deployment on VPS
 
 For this assignment the project was deployed on a Linux Virtual Machine using iximiuz Labs
 
